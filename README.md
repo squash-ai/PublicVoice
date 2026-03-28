@@ -94,11 +94,23 @@ Everything marked with `{{PLACEHOLDER}}` needs your input. Your initial setup do
 
 **Stream of consciousness is the input format.** Not a problem to fix. A feature to work with. The skill is designed for raw, unstructured, emotional input.
 
+## Compatibility
+
+This was built as a [Claude Code](https://claude.ai/code) skill, and the workflow routing and Evolve system are designed for that environment. But most of what's here is just structured Markdown. The boundary map, obligation layers, thesis deck, deflection phrases, and voice profile are all plain text — they work with any LLM, any AI assistant, or no AI at all.
+
+[Framework.md](Framework.md) is a fully standalone version — a fill-in-the-blanks reference you can use with ChatGPT, Gemini, a local model, or just printed out and pinned to your wall. No runtime dependency. No vendor lock-in.
+
+The full skill package (SKILL.md + Workflows/) is where Claude Code adds value — structured routing, automatic self-improvement via Evolve, and voice fingerprint matching. If you're using a different AI coding tool, the workflows still read as clear instructions that any capable model can follow.
+
 ## Who This Is For
 
 Anyone whose professional perspective carries institutional weight — even when speaking as an individual. If you've ever thought *"I have something valuable to say but I'm not sure where the line is"* — this is for you.
 
-The standalone [Framework.md](Framework.md) works without Claude Code as a fill-in-the-blanks reference. The full skill package with workflows requires [Claude Code](https://claude.ai/code) (CLI, desktop, or IDE extension). Opus recommended for voice fidelity.
+## Why This Exists
+
+I built this because I needed it. I work in an environment with real constraints — the kind where you think three times before posting anything, and most of the time you just don't. The problem isn't that the boundaries are wrong. The boundaries exist for good reasons. The problem is that the cognitive overhead of navigating them in real time silences people who have genuinely valuable things to contribute.
+
+I hope this serves as a catalyst for others dealing with the same thing — people in hard environments who've been sitting on insight because the complexity of speaking out (for all the right reasons) made it easier to stay quiet. You shouldn't have to choose between being responsible and being heard.
 
 ## License
 
