@@ -84,6 +84,8 @@ Workflows/
 
 Everything marked with `{{PLACEHOLDER}}` needs your input. Your initial setup doesn't need to be perfect — the Evolve workflow refines it with every use.
 
+**A note on rabbit holes:** This skill was extracted from a larger personal AI infrastructure. Some of the workflows and references (the Evolve system writing back to files, the activation model, the self-improvement loop) assume a surrounding skill framework that you may not have — and don't need. If you want the full automated experience in Claude Code, the simplest path is to use `/create-skill` or your AI tool's equivalent and point it at this directory. It'll wire everything up for you. If you just want the frameworks and checklists, [Framework.md](Framework.md) has you covered with zero infrastructure.
+
 ## Design Principles
 
 **Voice preservation is the prime directive.** If the output doesn't sound like you, you won't post it. Then the skill failed. PublicVoice preserves your sentence rhythm, vocabulary, emotional register, and rhetorical patterns. It structures and boundary-checks — it does not rewrite.
